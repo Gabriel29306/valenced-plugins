@@ -8,7 +8,7 @@
       "description": "Variable Fira Code font pack for Discord.",
       "author": "Gabriel29306",
       "channels": {
-        "latest": "1.0.1"
+        "latest": "1.0.2"
       },
       "versions": {
         "1.0.0": {
@@ -31,6 +31,22 @@
           "url": "https://raw.githubusercontent.com/Gabriel29306/valenced-plugins/main/pool/com.gabriel29306.fira-code@1.0.1.zip",
           "sha256": "585a1a98f568679cfd5850c94cdf8d1f7d3b358a836e2930e4942b039c4d3f44",
           "size": 141952,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        },
+        "1.0.2": {
+          "url": "https://raw.githubusercontent.com/Gabriel29306/valenced-plugins/main/pool/com.gabriel29306.fira-code@1.0.2.zip",
+          "sha256": "a41fa6fd42c2f34d88dabf320a498e513ab861ca7ca1dfad882d31ce6ee3899a",
+          "size": 141931,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
