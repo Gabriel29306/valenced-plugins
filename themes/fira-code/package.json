@@ -1,0 +1,7 @@
+{
+	"name": "@valenced/fira-code",
+	"type": "module",
+	"devDependencies": {
+		"@valenced/themes-api": "workspace:*"
+	}
+}
